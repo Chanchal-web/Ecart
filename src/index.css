@@ -1,0 +1,107 @@
+.nav-bar{
+    display: flex;
+    justify-content: space-between;
+    background-color:rgb(58, 209, 236) ;
+    padding: 10px;
+    color: white;
+}
+
+.brand{
+    font-weight: bolder;
+    width: 20%;
+    text-align: center;
+    font-size:1.5rem ;
+    text-decoration: none;
+    color: white;
+}
+
+.search-bar{
+    width: 60%;
+}
+
+.search-bar input{
+    width: 50%;
+    /*text-align: center;*/
+}
+
+input::placeholder{
+    padding: 10px;
+    font-weight: bold;
+}
+.cart{
+    width: 20%;
+    text-align:center ;
+    font-weight: bolder;
+    font-size: 1.5rem;
+    color: white;
+
+}
+
+.nav-bar-wrapper{
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+    background-color:rgb(28, 116, 132);
+    color: white;
+    font-weight: bold;
+}
+
+.img{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.img img{
+    width: 150px;
+    height: 150px;
+}
+.con{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap:4rem ;
+}
+.card {
+  transition: all 0.3s ease;
+  border: 1px solid #eee;
+  border-radius: 12px;
+}
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    
+}
+
+/* Image */
+.card-img-top {
+  transition: transform 0.3s ease;
+}
+.card:hover .card-img-top {
+  transform: scale(1.05);
+    
+}
+
+/* Title */
+.card-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: #333;
+}
+
+/* Price */
+.product-price {
+  font-size: 16px;
+  font-weight: bold;
+  color: #0099ff;
+}
+
+/* Button */
+.btn-primary {
+  background: #0099ff;
+  border: none;
+  transition:  0.3s ease;
+}
+.btn-primary:hover {
+  background: #0077cc;
+}
